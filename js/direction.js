@@ -526,7 +526,7 @@ function renderAyahs() {
 
     const audioButton = createElement(
       "button",
-      "flex h-10 w-10 shrink-0 items-center justify-center text-primary transition hover:scale-110",
+      "flex h-10 w-10 cursor-pointer shrink-0 items-center justify-center text-primary transition hover:scale-110",
     );
 
     audioButton.type = "button";
