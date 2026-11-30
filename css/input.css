@@ -125,12 +125,10 @@
   position: absolute;
   top: 35%;
   left: 13%;
-  rotate: 25deg;
   font-size: clamp(130px, 20vw, 230px);
   line-height: 1;
   color: white;
-  opacity: 0.18;
-  text-shadow: 0 0 70px rgba(185, 230, 202, 0.5);
+  opacity: 0.1;
   animation: moon-float 6s ease-in-out infinite;
 }
 
