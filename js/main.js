@@ -520,7 +520,12 @@ inspirasiTabs.forEach((tab) => {
 /* NAVBAR - ACTIVE SECTION ON SCROLL */
 const navbar = document.querySelector(".navbar");
 
-const navigationSections = ["beranda", "suarawaktu", "kebaikan", "inspirasi"]
+const navigationSections = [
+  "beranda",
+  "salamramadan",
+  "communitimes",
+  "ceritaramadan",
+]
   .map((id) => document.getElementById(id))
   .filter(Boolean);
 
