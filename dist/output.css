@@ -66,6 +66,7 @@
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
     --font-weight-black: 900;
     --tracking-tight: -0.025em;
     --tracking-normal: 0em;
@@ -74,6 +75,7 @@
     --tracking-widest: 0.1em;
     --leading-tight: 1.25;
     --leading-snug: 1.375;
+    --leading-relaxed: 1.625;
     --radius-md: 0.375rem;
     --radius-lg: 0.5rem;
     --radius-xl: 0.75rem;
@@ -402,6 +404,9 @@
   .mt-1 {
     margin-top: var(--spacing);
   }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
+  }
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
@@ -438,6 +443,12 @@
   .mr-2 {
     margin-right: calc(var(--spacing) * 2);
   }
+  .mb-1 {
+    margin-bottom: var(--spacing);
+  }
+  .mb-1\.5 {
+    margin-bottom: calc(var(--spacing) * 1.5);
+  }
   .mb-2 {
     margin-bottom: calc(var(--spacing) * 2);
   }
@@ -467,6 +478,9 @@
   }
   .mb-12 {
     margin-bottom: calc(var(--spacing) * 12);
+  }
+  .mb-20 {
+    margin-bottom: calc(var(--spacing) * 20);
   }
   .line-clamp-2 {
     overflow: hidden;
@@ -500,6 +514,10 @@
   }
   .aspect-\[16\/10\] {
     aspect-ratio: 16/10;
+  }
+  .size-8 {
+    width: calc(var(--spacing) * 8);
+    height: calc(var(--spacing) * 8);
   }
   .h-1 {
     height: var(--spacing);
@@ -564,9 +582,6 @@
   .h-\[76px\] {
     height: 76px;
   }
-  .h-\[90px\] {
-    height: 90px;
-  }
   .h-full {
     height: 100%;
   }
@@ -581,6 +596,9 @@
   }
   .max-h-\[calc\(100dvh-76px\)\] {
     max-height: calc(100dvh - 76px);
+  }
+  .min-h-3 {
+    min-height: calc(var(--spacing) * 3);
   }
   .min-h-\[300px\] {
     min-height: 300px;
@@ -648,6 +666,9 @@
   .w-\[300px\] {
     width: 300px;
   }
+  .w-auto {
+    width: auto;
+  }
   .w-full {
     width: 100%;
   }
@@ -666,26 +687,11 @@
   .max-w-7xl {
     max-width: var(--container-7xl);
   }
-  .max-w-\[2rem\] {
-    max-width: 2rem;
-  }
-  .max-w-\[15rem\] {
-    max-width: 15rem;
-  }
-  .max-w-\[20rem\] {
-    max-width: 20rem;
-  }
   .max-w-\[21rem\] {
     max-width: 21rem;
   }
-  .max-w-\[22rem\] {
-    max-width: 22rem;
-  }
   .max-w-\[420px\] {
     max-width: 420px;
-  }
-  .max-w-\[rem\] {
-    max-width: rem;
   }
   .max-w-full {
     max-width: 100%;
@@ -787,6 +793,9 @@
   }
   .flex-wrap {
     flex-wrap: wrap;
+  }
+  .place-items-center {
+    place-items: center;
   }
   .items-center {
     align-items: center;
@@ -938,6 +947,15 @@
   .border-\[\#EDF0E9\] {
     border-color: #EDF0E9;
   }
+  .border-\[\#d6e8dc\] {
+    border-color: #d6e8dc;
+  }
+  .border-\[\#e0ebe4\] {
+    border-color: #e0ebe4;
+  }
+  .border-\[\#edf1ee\] {
+    border-color: #edf1ee;
+  }
   .border-black {
     border-color: var(--color-black);
   }
@@ -1025,8 +1043,14 @@
   .bg-\[\#b9e6ca\]\/10 {
     background-color: color-mix(in oklab, #b9e6ca 10%, transparent);
   }
+  .bg-\[\#eaf6ef\] {
+    background-color: #eaf6ef;
+  }
   .bg-\[\#f0faf5\] {
     background-color: #f0faf5;
+  }
+  .bg-\[\#f2f8f4\] {
+    background-color: #f2f8f4;
   }
   .bg-black {
     background-color: var(--color-black);
@@ -1427,9 +1451,17 @@
     --tw-leading: 2.3;
     line-height: 2.3;
   }
+  .leading-\[2\] {
+    --tw-leading: 2;
+    line-height: 2;
+  }
   .leading-none {
     --tw-leading: 1;
     line-height: 1;
+  }
+  .leading-relaxed {
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
   }
   .leading-snug {
     --tw-leading: var(--leading-snug);
@@ -1446,6 +1478,10 @@
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
   }
   .font-medium {
     --tw-font-weight: var(--font-weight-medium);
@@ -1467,6 +1503,10 @@
     --tw-tracking: 0.3em;
     letter-spacing: 0.3em;
   }
+  .tracking-\[0\.12em\] {
+    --tw-tracking: 0.12em;
+    letter-spacing: 0.12em;
+  }
   .tracking-\[0\.15em\] {
     --tw-tracking: 0.15em;
     letter-spacing: 0.15em;
@@ -1474,6 +1514,10 @@
   .tracking-\[0\.18em\] {
     --tw-tracking: 0.18em;
     letter-spacing: 0.18em;
+  }
+  .tracking-\[0\.22em\] {
+    --tw-tracking: 0.22em;
+    letter-spacing: 0.22em;
   }
   .tracking-\[0\.25em\] {
     --tw-tracking: 0.25em;
@@ -1499,8 +1543,26 @@
     --tw-tracking: var(--tracking-widest);
     letter-spacing: var(--tracking-widest);
   }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .text-wrap {
+    text-wrap: wrap;
+  }
   .break-words {
     overflow-wrap: break-word;
+  }
+  .text-\[\#5c6e63\] {
+    color: #5c6e63;
+  }
+  .text-\[\#9aa69f\] {
+    color: #9aa69f;
+  }
+  .text-\[\#123d2d\] {
+    color: #123d2d;
+  }
+  .text-\[\#164b36\] {
+    color: #164b36;
   }
   .text-\[\#173B32\] {
     color: #173B32;
@@ -1508,17 +1570,41 @@
   .text-\[\#173B32\]\/55 {
     color: color-mix(in oklab, #173B32 55%, transparent);
   }
+  .text-\[\#183e2f\] {
+    color: #183e2f;
+  }
+  .text-\[\#284c3a\] {
+    color: #284c3a;
+  }
   .text-\[\#294C3E\] {
     color: #294C3E;
   }
+  .text-\[\#929e96\] {
+    color: #929e96;
+  }
+  .text-\[\#64756c\] {
+    color: #64756c;
+  }
+  .text-\[\#547061\] {
+    color: #547061;
+  }
+  .text-\[\#627269\] {
+    color: #627269;
+  }
   .text-\[\#829487\] {
     color: #829487;
+  }
+  .text-\[\#a27b3c\] {
+    color: #a27b3c;
   }
   .text-\[\#b9e6ca\]\/20 {
     color: color-mix(in oklab, #b9e6ca 20%, transparent);
   }
   .text-\[\#b9e6ca\]\/25 {
     color: color-mix(in oklab, #b9e6ca 25%, transparent);
+  }
+  .text-\[\#b17c2d\] {
+    color: #b17c2d;
   }
   .text-accent {
     color: var(--color-accent);
@@ -1661,6 +1747,9 @@
   .uppercase {
     text-transform: uppercase;
   }
+  .italic {
+    font-style: italic;
+  }
   .underline {
     text-decoration-line: underline;
   }
@@ -1673,6 +1762,10 @@
   }
   .opacity-50 {
     opacity: 50%;
+  }
+  .shadow-\[0_12px_35px_rgba\(20\,60\,40\,0\.045\)\] {
+    --tw-shadow: 0 12px 35px var(--tw-shadow-color, rgba(20,60,40,0.045));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .shadow-\[0_15px_50px_rgba\(20\,60\,40\,0\.05\)\] {
     --tw-shadow: 0 15px 50px var(--tw-shadow-color, rgba(20,60,40,0.05));
@@ -1806,6 +1899,9 @@
     }
     .hover\:bg-\[\#EAF6EF\]:hover {
       background-color: #EAF6EF;
+    }
+    .hover\:bg-\[\#eaf6ef\]:hover {
+      background-color: #eaf6ef;
     }
     .hover\:bg-accent:hover {
       background-color: var(--color-accent);
@@ -2015,9 +2111,6 @@
     .sm\:items-center {
       align-items: center;
     }
-    .sm\:items-start {
-      align-items: flex-start;
-    }
     .sm\:justify-between {
       justify-content: space-between;
     }
@@ -2032,6 +2125,9 @@
     }
     .sm\:gap-8 {
       gap: calc(var(--spacing) * 8);
+    }
+    .sm\:rounded-3xl {
+      border-radius: var(--radius-3xl);
     }
     .sm\:rounded-\[28px\] {
       border-radius: 28px;
@@ -2059,9 +2155,6 @@
     }
     .sm\:pt-36 {
       padding-top: calc(var(--spacing) * 36);
-    }
-    .sm\:text-start {
-      text-align: start;
     }
     .sm\:text-2xl {
       font-size: var(--text-2xl);
@@ -2100,8 +2193,14 @@
     }
   }
   @media (width >= 48rem) {
+    .md\:sticky {
+      position: sticky;
+    }
     .md\:top-5 {
       top: calc(var(--spacing) * 5);
+    }
+    .md\:top-24 {
+      top: calc(var(--spacing) * 24);
     }
     .md\:right-0 {
       right: 0px;
@@ -2130,11 +2229,20 @@
     .md\:col-span-12 {
       grid-column: span 12 / span 12;
     }
+    .md\:mt-2 {
+      margin-top: calc(var(--spacing) * 2);
+    }
+    .md\:mb-4 {
+      margin-bottom: calc(var(--spacing) * 4);
+    }
     .md\:mb-10 {
       margin-bottom: calc(var(--spacing) * 10);
     }
     .md\:mb-16 {
       margin-bottom: calc(var(--spacing) * 16);
+    }
+    .md\:block {
+      display: block;
     }
     .md\:flex {
       display: flex;
@@ -2163,6 +2271,9 @@
     .md\:w-auto {
       width: auto;
     }
+    .md\:w-full {
+      width: 100%;
+    }
     .md\:w-max {
       width: max-content;
     }
@@ -2180,6 +2291,9 @@
     }
     .md\:grid-cols-12 {
       grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .md\:grid-cols-\[235px_minmax\(0\,1fr\)\] {
+      grid-template-columns: 235px minmax(0,1fr);
     }
     .md\:flex-row {
       flex-direction: row;
@@ -2207,6 +2321,9 @@
     }
     .md\:p-1\.5 {
       padding: calc(var(--spacing) * 1.5);
+    }
+    .md\:p-5 {
+      padding: calc(var(--spacing) * 5);
     }
     .md\:p-8 {
       padding: calc(var(--spacing) * 8);
@@ -2287,32 +2404,11 @@
     .lg\:h-12 {
       height: calc(var(--spacing) * 12);
     }
-    .lg\:h-\[0px\] {
-      height: 0px;
-    }
-    .lg\:h-\[10px\] {
-      height: 10px;
-    }
-    .lg\:h-\[11px\] {
-      height: 11px;
-    }
     .lg\:h-\[80px\] {
       height: 80px;
     }
     .lg\:h-\[90px\] {
       height: 90px;
-    }
-    .lg\:h-\[100px\] {
-      height: 100px;
-    }
-    .lg\:h-\[120px\] {
-      height: 120px;
-    }
-    .lg\:h-\[150px\] {
-      height: 150px;
-    }
-    .lg\:h-\[px\] {
-      height: px;
     }
     .lg\:max-h-none {
       max-height: none;
@@ -2320,44 +2416,14 @@
     .lg\:w-12 {
       width: calc(var(--spacing) * 12);
     }
-    .lg\:w-\[0px\] {
-      width: 0px;
-    }
-    .lg\:w-\[10px\] {
-      width: 10px;
-    }
-    .lg\:w-\[20px\] {
-      width: 20px;
-    }
     .lg\:w-\[110px\] {
       width: 110px;
-    }
-    .lg\:w-\[120\] {
-      width: 120;
-    }
-    .lg\:w-\[120px\] {
-      width: 120px;
-    }
-    .lg\:w-\[150px\] {
-      width: 150px;
     }
     .lg\:w-\[180px\] {
       width: 180px;
     }
-    .lg\:w-\[200px\] {
-      width: 200px;
-    }
-    .lg\:w-\[220px\] {
-      width: 220px;
-    }
-    .lg\:w-\[250px\] {
-      width: 250px;
-    }
     .lg\:w-\[calc\(\(100\%-3rem\)\/3\)\] {
       width: calc((100% - 3rem) / 3);
-    }
-    .lg\:w-\[px\] {
-      width: px;
     }
     .lg\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2394,12 +2460,6 @@
     }
     .lg\:px-15 {
       padding-inline: calc(var(--spacing) * 15);
-    }
-    .lg\:pt-1 {
-      padding-top: var(--spacing);
-    }
-    .lg\:pt-10 {
-      padding-top: calc(var(--spacing) * 10);
     }
     .lg\:pt-13 {
       padding-top: calc(var(--spacing) * 13);
@@ -2913,6 +2973,356 @@
     rotate: 4deg;
   }
 }
+.ramadan-daily-section {
+  padding: 80px 20px;
+  background: #f0faf5;
+}
+.ramadan-daily-container {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+.ramadan-daily-heading {
+  margin: 0 auto 38px;
+  max-width: 720px;
+  text-align: center;
+}
+.ramadan-eyebrow {
+  margin: 0;
+  color: #b17c2d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+}
+.ramadan-daily-heading h2 {
+  margin: 10px 0 12px;
+  color: #123d2d;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.ramadan-daily-heading h2 span {
+  color: #0b8054;
+}
+.ramadan-daily-heading > p:last-child {
+  margin: 0;
+  color: #64756c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.ramadan-daily-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 22px;
+  align-items: stretch;
+}
+.ramadan-calendar-card, .ramadan-quote-card {
+  min-width: 0;
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: 0 18px 50px rgba(20, 60, 40, 0.07);
+}
+.ramadan-calendar-card {
+  border: 1px solid #dcebe2;
+  background: #fff;
+}
+.daily-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.daily-card-heading h3 {
+  margin: 7px 0 0;
+  color: #173d2e;
+  font-family: var(--font-display);
+  font-size: clamp(21px, 2.5vw, 28px);
+  font-weight: 700;
+}
+.daily-card-heading h3 span {
+  color: #0b8054;
+}
+.calendar-month-label {
+  margin: 5px 0 15px;
+  color: #53685c;
+  font-size: 12px;
+  font-weight: 700;
+}
+.ramadan-weekdays, .ramadan-calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+.ramadan-weekdays {
+  margin-bottom: 8px;
+}
+.ramadan-weekdays span {
+  padding: 6px 0;
+  color: #8a9a90;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+}
+.calendar-day {
+  display: flex;
+  min-width: 0;
+  min-height: 57px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid #e6eee8;
+  border-radius: 12px;
+  background: #fbfdfb;
+  color: #234c39;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.calendar-day strong {
+  font-size: 14px;
+  line-height: 1;
+}
+.calendar-day small {
+  color: #8a9a90;
+  font-size: 9px;
+}
+.calendar-day:hover {
+  border-color: #0b8054;
+  background: #eef8f1;
+}
+.calendar-day.is-selected {
+  border-color: #0b8054;
+  background: #0b8054;
+  color: #fff;
+  box-shadow: 0 5px 14px rgba(11, 128, 84, 0.2);
+}
+.calendar-day.is-selected small {
+  color: rgba(255, 255, 255, 0.78);
+}
+.calendar-day.is-today:not(.is-selected) {
+  outline: 2px solid #c69a4a;
+  outline-offset: 1px;
+}
+.calendar-day.is-special:not(.is-selected) {
+  background: #fff8e9;
+  border-color: #ead5aa;
+}
+.calendar-empty {
+  min-height: 57px;
+}
+.calendar-selected-date {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: #f0f8f3;
+}
+.selected-date-number {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  place-items: center;
+  border-radius: 13px;
+  background: #0b8054;
+  color: white;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+}
+.calendar-selected-date strong, .calendar-selected-date span:not(.selected-date-number) {
+  display: block;
+}
+.calendar-selected-date strong {
+  color: #17412f;
+  font-size: 13px;
+}
+.calendar-selected-date div span {
+  margin-top: 4px;
+  color: #728278;
+  font-size: 11px;
+}
+.calendar-disclaimer {
+  margin: 12px 0 0;
+  color: #89968e;
+  font-size: 10px;
+  line-height: 1.6;
+}
+.ramadan-quote-card {
+  position: relative;
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  background: radial-gradient( circle at 100% 0%, rgba(210, 173, 103, 0.19), transparent 34% ), linear-gradient(145deg, #164a38, #082f25);
+  color: #fff;
+}
+.ramadan-quote-card::after {
+  position: absolute;
+  right: -40px;
+  bottom: -75px;
+  color: rgba(255, 255, 255, 0.045);
+  content: "☾";
+  font-family: serif;
+  font-size: 260px;
+  line-height: 1;
+  pointer-events: none;
+}
+.quote-card-top, .quote-card-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.quote-sparkle {
+  color: #fff;
+  font-size: 20px;
+}
+.quote-mark {
+  position: relative;
+  z-index: 1;
+  height: 54px;
+  margin-top: 27px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 88px;
+  line-height: 1;
+}
+.ramadan-quote-card blockquote {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(23px, 2.7vw, 32px);
+  font-weight: 600;
+  line-height: 1.48;
+}
+.quote-attribution {
+  position: relative;
+  z-index: 1;
+  margin: 22px 0 30px;
+  color: #fff;
+  font-size: 12px;
+}
+.quote-card-footer {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+.quote-card-footer > span {
+  color: #fff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+.quote-actions {
+  display: flex;
+  gap: 8px;
+}
+.quote-action {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.quote-action:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.quote-action svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+.quote-feedback {
+  position: relative;
+  z-index: 1;
+  min-height: 14px;
+  margin: 8px 0 0;
+  color: #d9e8dc;
+  font-size: 10px;
+}
+.direction-tabs-wrap {
+  display: flex;
+  justify-content: center;
+}
+.direction-tabs {
+  display: inline-flex;
+  width: min(100%, 620px);
+  gap: 8px;
+  padding: 7px;
+  border: 1px solid #dcebe1;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(20, 60, 40, 0.05);
+}
+.direction-tab {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  background: transparent;
+  color: #66766d;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s ease;
+}
+.direction-tab:hover {
+  background: #f3f8f4;
+  color: #174b36;
+}
+.direction-tab.is-active {
+  border-color: #cfe5d6;
+  background: #eaf6ef;
+  color: #08784e;
+}
+.direction-tab-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 11px;
+  background: #f1f5f2;
+  color: #98743c;
+  font-size: 23px;
+}
+.direction-tab.is-active .direction-tab-icon {
+  background: #d7ecdf;
+  color: #08784e;
+}
+.direction-tab strong, .direction-tab small {
+  display: block;
+}
+.direction-tab strong {
+  font-size: 12px;
+  font-weight: 800;
+}
+.direction-tab small {
+  margin-top: 4px;
+  color: #91a097;
+  font-size: 10px;
+}
+[role="tabpanel"][hidden] {
+  display: none !important;
+}
 @media (max-width: 767px) {
   .ramadan-moon {
     top: 25%;
@@ -2955,6 +3365,53 @@
   .prayer-value {
     font-size: 17px;
   }
+  .ramadan-daily-section {
+    padding: 62px 16px 70px;
+  }
+  .ramadan-daily-heading {
+    margin-bottom: 25px;
+  }
+  .ramadan-daily-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .ramadan-calendar-card, .ramadan-quote-card {
+    padding: 21px;
+    border-radius: 21px;
+  }
+  .calendar-day {
+    min-height: 52px;
+    border-radius: 10px;
+  }
+  .calendar-day strong {
+    font-size: 13px;
+  }
+  .calendar-day small {
+    font-size: 8px;
+  }
+  .ramadan-quote-card {
+    min-height: 330px;
+  }
+  .direction-tabs {
+    gap: 5px;
+    padding: 5px;
+  }
+  .direction-tab {
+    gap: 8px;
+    padding: 11px 9px;
+  }
+  .direction-tab-icon {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+    font-size: 19px;
+  }
+  .direction-tab strong {
+    font-size: 10px;
+  }
+  .direction-tab small {
+    font-size: 8px;
+  }
 }
 @media (max-width: 380px) {
   .hero-section {
@@ -2968,6 +3425,18 @@
   }
   .prayer-value {
     font-size: 15px;
+  }
+  .ramadan-weekdays, .ramadan-calendar-days {
+    gap: 4px;
+  }
+  .calendar-day {
+    min-height: 47px;
+  }
+  .calendar-day small {
+    font-size: 7px;
+  }
+  .ramadan-calendar-card, .ramadan-quote-card {
+    padding: 16px;
   }
 }
 @property --tw-translate-x {

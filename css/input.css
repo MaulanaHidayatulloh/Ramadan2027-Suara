@@ -629,6 +629,425 @@
   }
 }
 
+/* RAMADAN DAILY SECTION */
+.ramadan-daily-section {
+  padding: 80px 20px;
+  background: #f0faf5;
+}
+
+.ramadan-daily-container {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.ramadan-daily-heading {
+  margin: 0 auto 38px;
+  max-width: 720px;
+  text-align: center;
+}
+
+.ramadan-eyebrow {
+  margin: 0;
+  color: #b17c2d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+}
+
+.ramadan-daily-heading h2 {
+  margin: 10px 0 12px;
+  color: #123d2d;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.ramadan-daily-heading h2 span {
+  color: #0b8054;
+}
+
+.ramadan-daily-heading > p:last-child {
+  margin: 0;
+  color: #64756c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ramadan-daily-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.ramadan-calendar-card,
+.ramadan-quote-card {
+  min-width: 0;
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: 0 18px 50px rgba(20, 60, 40, 0.07);
+}
+
+.ramadan-calendar-card {
+  border: 1px solid #dcebe2;
+  background: #fff;
+}
+
+.daily-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.daily-card-heading h3 {
+  margin: 7px 0 0;
+  color: #173d2e;
+  font-family: var(--font-display);
+  font-size: clamp(21px, 2.5vw, 28px);
+  font-weight: 700;
+}
+
+.daily-card-heading h3 span {
+  color: #0b8054;
+}
+
+.calendar-month-label {
+  margin: 5px 0 15px;
+  color: #53685c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ramadan-weekdays,
+.ramadan-calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.ramadan-weekdays {
+  margin-bottom: 8px;
+}
+
+.ramadan-weekdays span {
+  padding: 6px 0;
+  color: #8a9a90;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.calendar-day {
+  display: flex;
+  min-width: 0;
+  min-height: 57px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid #e6eee8;
+  border-radius: 12px;
+  background: #fbfdfb;
+  color: #234c39;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.calendar-day strong {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.calendar-day small {
+  color: #8a9a90;
+  font-size: 9px;
+}
+.calendar-day:hover {
+  border-color: #0b8054;
+  background: #eef8f1;
+}
+
+.calendar-day.is-selected {
+  border-color: #0b8054;
+  background: #0b8054;
+  color: #fff;
+  box-shadow: 0 5px 14px rgba(11, 128, 84, 0.2);
+}
+
+.calendar-day.is-selected small {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.calendar-day.is-today:not(.is-selected) {
+  outline: 2px solid #c69a4a;
+  outline-offset: 1px;
+}
+
+.calendar-day.is-special:not(.is-selected) {
+  background: #fff8e9;
+  border-color: #ead5aa;
+}
+
+.calendar-empty {
+  min-height: 57px;
+}
+
+.calendar-selected-date {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: #f0f8f3;
+}
+
+.selected-date-number {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  place-items: center;
+  border-radius: 13px;
+  background: #0b8054;
+  color: white;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.calendar-selected-date strong,
+.calendar-selected-date span:not(.selected-date-number) {
+  display: block;
+}
+
+.calendar-selected-date strong {
+  color: #17412f;
+  font-size: 13px;
+}
+
+.calendar-selected-date div span {
+  margin-top: 4px;
+  color: #728278;
+  font-size: 11px;
+}
+
+.calendar-disclaimer {
+  margin: 12px 0 0;
+  color: #89968e;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.ramadan-quote-card {
+  position: relative;
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(210, 173, 103, 0.19),
+      transparent 34%
+    ),
+    linear-gradient(145deg, #164a38, #082f25);
+  color: #fff;
+}
+
+.ramadan-quote-card::after {
+  position: absolute;
+  right: -40px;
+  bottom: -75px;
+  color: rgba(255, 255, 255, 0.045);
+  content: "☾";
+  font-family: serif;
+  font-size: 260px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.quote-card-top,
+.quote-card-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.quote-sparkle {
+  color: #fff;
+  font-size: 20px;
+}
+
+.quote-mark {
+  position: relative;
+  z-index: 1;
+  height: 54px;
+  margin-top: 27px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 88px;
+  line-height: 1;
+}
+
+.ramadan-quote-card blockquote {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(23px, 2.7vw, 32px);
+  font-weight: 600;
+  line-height: 1.48;
+}
+
+.quote-attribution {
+  position: relative;
+  z-index: 1;
+  margin: 22px 0 30px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.quote-card-footer {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.quote-card-footer > span {
+  color: #fff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.quote-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.quote-action {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.quote-action:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.quote-action svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.quote-feedback {
+  position: relative;
+  z-index: 1;
+  min-height: 14px;
+  margin: 8px 0 0;
+  color: #d9e8dc;
+  font-size: 10px;
+}
+
+/* DIRECTION CONTENT TABS */
+.direction-tabs-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.direction-tabs {
+  display: inline-flex;
+  width: min(100%, 620px);
+  gap: 8px;
+  padding: 7px;
+  border: 1px solid #dcebe1;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(20, 60, 40, 0.05);
+}
+
+.direction-tab {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  background: transparent;
+  color: #66766d;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+.direction-tab:hover {
+  background: #f3f8f4;
+  color: #174b36;
+}
+
+.direction-tab.is-active {
+  border-color: #cfe5d6;
+  background: #eaf6ef;
+  color: #08784e;
+}
+
+.direction-tab-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 11px;
+  background: #f1f5f2;
+  color: #98743c;
+  font-size: 23px;
+}
+
+.direction-tab.is-active .direction-tab-icon {
+  background: #d7ecdf;
+  color: #08784e;
+}
+
+.direction-tab strong,
+.direction-tab small {
+  display: block;
+}
+
+.direction-tab strong {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.direction-tab small {
+  margin-top: 4px;
+  color: #91a097;
+  font-size: 10px;
+}
+
+[role="tabpanel"][hidden] {
+  display: none !important;
+}
+
 /* RESPONSIVE */
 @media (max-width: 767px) {
   .ramadan-moon {
@@ -682,6 +1101,67 @@
   .prayer-value {
     font-size: 17px;
   }
+
+  .ramadan-daily-section {
+    padding: 62px 16px 70px;
+  }
+
+  .ramadan-daily-heading {
+    margin-bottom: 25px;
+  }
+
+  .ramadan-daily-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .ramadan-calendar-card,
+  .ramadan-quote-card {
+    padding: 21px;
+    border-radius: 21px;
+  }
+
+  .calendar-day {
+    min-height: 52px;
+    border-radius: 10px;
+  }
+
+  .calendar-day strong {
+    font-size: 13px;
+  }
+
+  .calendar-day small {
+    font-size: 8px;
+  }
+
+  .ramadan-quote-card {
+    min-height: 330px;
+  }
+
+  .direction-tabs {
+    gap: 5px;
+    padding: 5px;
+  }
+
+  .direction-tab {
+    gap: 8px;
+    padding: 11px 9px;
+  }
+
+  .direction-tab-icon {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+    font-size: 19px;
+  }
+
+  .direction-tab strong {
+    font-size: 10px;
+  }
+
+  .direction-tab small {
+    font-size: 8px;
+  }
 }
 
 @media (max-width: 380px) {
@@ -699,5 +1179,23 @@
 
   .prayer-value {
     font-size: 15px;
+  }
+
+  .ramadan-weekdays,
+  .ramadan-calendar-days {
+    gap: 4px;
+  }
+
+  .calendar-day {
+    min-height: 47px;
+  }
+
+  .calendar-day small {
+    font-size: 7px;
+  }
+
+  .ramadan-calendar-card,
+  .ramadan-quote-card {
+    padding: 16px;
   }
 }

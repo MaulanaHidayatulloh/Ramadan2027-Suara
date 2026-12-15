@@ -8,6 +8,12 @@ Website Ramadan interaktif yang dirancang untuk menemani pengguna menjalani bula
 
 Halaman utama yang menyajikan informasi, konten, dan inspirasi seputar Ramadan, serta akses ke berbagai fitur yang tersedia.
 
+- Kalender Ramadan 1448 H dengan pemilihan tanggal.
+- Quote of The Day yang berganti otomatis berdasarkan tanggal.
+- Menyalin dan membagikan kutipan melalui WhatsApp.
+
+> Tanggal Masehi pada kalender Ramadan menggunakan acuan kalender perkiraan 2027 dan perlu disesuaikan jika ada penetapan resmi yang berbeda.
+
 ### 🕌 The Reminder - Jadwal Imsakiyah
 
 - Menampilkan jadwal imsakiyah dan waktu salat.
@@ -22,8 +28,11 @@ Halaman utama yang menyajikan informasi, konten, dan inspirasi seputar Ramadan, 
 - Menghitung estimasi zakat dengan kadar 2,5%.
 - Menampilkan status hasil perhitungan.
 
-### 📖 The Direction - Tadarus Al-Qur'an
+### 📖 The Direction - Tadarus Al-Qur'an & Doa Harian
 
+- Membaca kumpulan doa harian Ramadan dengan teks Arab, latin, dan terjemahan.
+- Memfilter doa berdasarkan kategori.
+- Menyalin teks doa.
 - Memilih surah Al-Qur'an.
 - Memilih rentang ayat untuk dibaca.
 - Menampilkan informasi surah dan ayat.
@@ -88,12 +97,12 @@ npm run dev
 
 ## 🌐 Pages
 
-| Page              | File              | Description                                    |
-| ----------------- | ----------------- | ---------------------------------------------- |
-| Homepage          | `index.html`      | Halaman utama RamadanSuara                     |
-| Jadwal Imsakiyah  | `reminder.html`   | Jadwal Ramadan berdasarkan kota/kabupaten      |
-| Kalkulator Zakat  | `calculator.html` | Menghitung estimasi zakat                      |
-| Tadarus Al-Qur'an | `direction.html`  | Membaca Al-Qur'an dan memantau progres tadarus |
+| Page                 | File              | Description                                                          |
+| -------------------- | ----------------- | -------------------------------------------------------------------- |
+| Homepage             | `index.html`      | Halaman utama RamadanSuara                                           |
+| Jadwal Imsakiyah     | `reminder.html`   | Jadwal Ramadan berdasarkan kota/kabupaten                            |
+| Kalkulator Zakat     | `calculator.html` | Menghitung estimasi zakat                                            |
+| Tadarus & Doa Harian | `direction.html`  | Membaca Al-Qur'an, memantau progres tadarus, dan membaca doa Ramadan |
 
 ---
 

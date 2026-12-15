@@ -446,6 +446,106 @@
     </section>
 
     <main class="relative bg-[#f0faf5]">
+      <!-- RAMADAN DAILY: KALENDER & QUOTE -->
+      <section id="ramadan-daily" class="ramadan-daily-section">
+        <div class="ramadan-daily-container">
+          <div class="ramadan-daily-grid">
+            <!-- Calendar -->
+            <article class="ramadan-calendar-card">
+              <div class="daily-card-heading">
+                <div>
+                  <h3>Kalender Ramadan <span>1448 H</span></h3>
+                </div>
+              </div>
+              <div class="calendar-month-label" id="ramadan-calendar-range">
+                8 Februari – 9 Maret 2027
+              </div>
+              <div class="ramadan-weekdays" aria-hidden="true">
+                <span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span
+                ><span>Jum</span><span>Sab</span><span>Min</span>
+              </div>
+              <div
+                class="ramadan-calendar-days"
+                id="ramadan-calendar-days"
+                aria-label="Tanggal Ramadan 1448 Hijriah"
+              ></div>
+              <div class="calendar-selected-date" aria-live="polite">
+                <span class="selected-date-number" id="calendar-selected-day"
+                  >01</span
+                >
+                <div>
+                  <strong id="calendar-selected-hijri">1 Ramadan 1448 H</strong>
+                  <span id="calendar-selected-gregorian"
+                    >Senin, 8 Februari 2027</span
+                  >
+                </div>
+              </div>
+              <p class="calendar-disclaimer">
+                Tanggal Masehi mengikuti kalender perkiraan. Penetapan awal
+                Ramadan tetap mengikuti keputusan pemerintah/otoritas yang
+                diikuti.
+              </p>
+            </article>
+
+            <!-- Quote of the Day -->
+            <article class="ramadan-quote-card">
+              <div class="quote-card-top">
+                <span class="quote-sparkle" aria-hidden="true">✦</span>
+                <p class="font-bold font-display">Quote of the Day</p>
+                <span class="quote-sparkle" aria-hidden="true">✧</span>
+              </div>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <blockquote id="ramadan-daily-quote" aria-live="polite">
+                Jadikan Ramadan sebagai kesempatan untuk menumbuhkan kebaikan,
+                satu langkah kecil setiap hari.
+              </blockquote>
+              <p class="quote-attribution" id="ramadan-quote-attribution">
+                — Pengingat Ramadan
+              </p>
+              <div class="quote-card-footer">
+                <span id="ramadan-quote-date">QUOTE OF THE DAY</span>
+                <div class="quote-actions">
+                  <button
+                    type="button"
+                    id="quote-copy"
+                    class="quote-action"
+                    aria-label="Salin kutipan"
+                    title="Salin kutipan"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="8" y="8" width="12" height="12" rx="2"></rect>
+                      <path
+                        d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                      ></path>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    id="quote-share"
+                    class="quote-action"
+                    aria-label="Bagikan kutipan"
+                    title="Bagikan kutipan"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="18" cy="5" r="3"></circle>
+                      <circle cx="6" cy="12" r="3"></circle>
+                      <circle cx="18" cy="19" r="3"></circle>
+                      <path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <p
+                class="quote-feedback"
+                id="quote-feedback"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- SECTION ARTICLE SLIDER -->
       <section id="artikel" class="overflow-hidden py-20 sm:py-24">
         <div class="mx-auto max-w-7xl px-5 lg:px-10">
@@ -2147,5 +2247,6 @@
     </footer>
 
     <script src="./js/main.js"></script>
+    <script src="./js/ramadan-daily.js"></script>
   </body>
 </html>
